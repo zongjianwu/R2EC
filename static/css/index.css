@@ -330,3 +330,65 @@ a:hover {
     font-size: 1.65rem !important;
   }
 }
+
+
+/* Refined section palette: subtle alternating academic tints */
+:root {
+  --r2ec-section-white: #FFFFFF;
+  --r2ec-section-blue: #F7F9FC;
+  --r2ec-section-cool: #F3F7FB;
+  --r2ec-section-soft: #FAFBFD;
+}
+
+.publication-authors,
+.publication-authors a,
+.publication-authors a:hover {
+  color: #334155 !important;
+  font-weight: 400 !important;
+  text-decoration: none !important;
+}
+
+.publication-authors a:hover {
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+}
+
+.section-abstract {
+  background: var(--r2ec-section-white) !important;
+}
+
+.section-benchmark {
+  background: var(--r2ec-section-blue) !important;
+}
+
+.section-leaderboard {
+  background: var(--r2ec-section-cool) !important;
+}
+
+.section-method {
+  background: var(--r2ec-section-soft) !important;
+}
+
+.section-bibtex {
+  background: #F1F5FA !important;
+  border-top: 1px solid #E3EAF2;
+}
+
+.section-bibtex .title {
+  color: var(--r2ec-ink) !important;
+}
+
+.section-bibtex > .container > div[style*="box-shadow"] {
+  box-shadow: 0 3px 14px rgba(23, 43, 77, 0.10) !important;
+}
+
+.section-bibtex pre {
+  background: #244A78 !important;
+}
+
+@media screen and (max-width: 768px) {
+  .section {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
