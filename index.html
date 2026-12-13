@@ -132,11 +132,11 @@
           <p>
             Referring Expression Comprehension (REC) aims to detect visual targets by the given images and corresponding natural language expressions. 
             Despite recent advances in vision-language models, existing REC benchmarks cover limited reasoning scenarios and impose restrictive task settings, 
-            typically assuming that each expression maps to a unique object. To address these limitations, we introduce R$^2$EC, 
+            typically assuming that each expression maps to a unique object. To address these limitations, we introduce R²EC, 
             a reasoning-centric benchmark for open-world REC.
           </p>
           <p>
-            R$^2$EC features three key advancements: (1) diverse reasoning scenarios including forged sample reasoning, 
+            R²EC features three key advancements: (1) diverse reasoning scenarios including forged sample reasoning, 
             artistic and sports understanding, visually intensive settings, and more; 
             (2) variable target counts covering none-target, single-target, and multi-target scenarios; 
             (3) flexible image inputs supporting single-image and multi-image inputs. 
@@ -146,7 +146,7 @@
           <p>
             Finally, we develop a progressive reasoning agent (ProRA), which decouples complex expressions into core semantics and sub-evidences via 
             a three-stage Observation–Candidate Generation–Verification cascade, alleviating target omission and confusion between visually similar instances. 
-            Extensive experiments demonstrate that R$^2$EC substantially challenges existing models in complex reasoning scenarios, 
+            Extensive experiments demonstrate that R²EC substantially challenges existing models in complex reasoning scenarios, 
             paving the way for reasoning-centric REC.
           </p>
         </div>
@@ -164,7 +164,7 @@
         <h2 class="title is-3">Benchmark Design</h2>
         <div class="content has-text-justified">
           <p>
-            Overview and representative qualitative examples of the <strong>R$^2$EC</strong> benchmark.
+            Overview and representative qualitative examples of the <strong>R²EC</strong> benchmark.
           </p>
         </div>
 
@@ -175,7 +175,7 @@
             </figure>
           </a>
           <p class="subtitle is-6 mt-3 has-text-grey">
-            Figure 1: Comprehensive visualization of R$^2$EC Benchmark.
+            Figure 1: Comprehensive visualization of R²EC Benchmark.
           </p>
         </div>
       </div>
@@ -189,7 +189,7 @@
         
         <div class="content has-text-justified mt-4">
           <p>
-            <strong>R$^2$EC</strong> benchmark establishes a large-scale, robust evaluation environment tailored for open-world Referring Expression Comprehension. The detailed statistical composition is summarized below:
+            <strong>R²EC</strong> benchmark establishes a large-scale, robust evaluation environment tailored for open-world Referring Expression Comprehension. The detailed statistical composition is summarized below:
           </p>
         </div>
 
@@ -222,7 +222,7 @@
 
         <div class="has-text-centered my-5">
           <figure class="image" style="width: 100%; max-width: 900px; margin: 0 auto;">
-            <img src="static/images/dataset_statistic.svg" alt="OpenRef Benchmark Statistics" style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 2px 12px rgba(0,0,0,0.05);">
+            <img src="static/images/dataset_statistic.svg" alt="R²EC Benchmark Statistics" style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 2px 12px rgba(0,0,0,0.05);">
           </figure>
           <p class="subtitle is-6 mt-3 has-text-grey">
             Figure 2: Detailed statistical distribution of referring target sizes, target numbers, and phrase vocabularies.
@@ -231,7 +231,7 @@
 
         <div class="content has-text-justified mt-4">
           <p class="is-size-6">
-            Across these samples, OpenRef comprises a total of <strong>37,698 object instances</strong>. Notably, each expression refers to an average of <strong>4.24 objects</strong>, presenting a significant challenge for precise localization and negative rejection reliability (N3R).
+            Across these samples, R²EC comprises a total of <strong>37,698 object instances</strong>. Notably, each expression refers to an average of <strong>4.24 objects</strong>, presenting a significant challenge for precise localization and negative rejection reliability (N3R).
           </p>
         </div>
 
@@ -246,7 +246,7 @@
 
     <div class="has-text-centered mb-4">
       <h1 class="title is-3" style="font-weight: 800; color: #183153; letter-spacing: -0.5px;">
-        🏆 OpenRef Leaderboard
+        🏆 R²EC Leaderboard
       </h1>
     </div>
 
