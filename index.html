@@ -130,19 +130,24 @@
         <h2 class="title is-3">Abstract</h2>
         <div class="content has-text-justified">
           <p>
-            Referring expression comprehension (REC) aims to localize a target object within an image based on a given expression. Although recent advances in vision-language models have led
-            to substantial improvements in REC tasks, current REC benchmarks often hold simple scenarios and the assumption that each expression maps to a unique object. These limitations hinder the
-            deployment of REC models in open-world environments. To fill this gap, we introduce <strong style="color: #2864C5; font-size: 1.05em;">OpenRef</strong>, <strong>a new benchmark for REC in complex visual and linguistic scenarios.</strong>
+            Referring Expression Comprehension (REC) aims to detect visual targets by the given images and corresponding natural language expressions. 
+            Despite recent advances in vision-language models, existing REC benchmarks cover limited reasoning scenarios and impose restrictive task settings, 
+            typically assuming that each expression maps to a unique object. To address these limitations, we introduce R$^2$EC, 
+            a reasoning-centric benchmark for open-world REC.
           </p>
           <p>
-            <strong>OpenRef features three key advancements:</strong> <strong style="color: #2864C5; font-weight: 500;">1) Diverse visual scenarios:</strong> spanning diverse visual domains, including ground views, drone views, dark scenes and adverse weather conditions; <strong style="color: #2864C5; font-weight: 500;">2) Variable target counts:</strong> breaking the
-            single-target limitation with multi-target and none-target samples; <strong style="color: #2864C5; font-weight: 500;">3) Rich vocabulary types:</strong> incorporating proper nouns, polysemous words and ordinal terms to fit a wider range of expression
-            needs. Furthermore, as traditional metrics are insufficient for open-world setting, we leverage <strong>F1</strong> to measure grounding accuracy and propose <strong>N3R (Negative Relative Rejection Reliability)</strong> to assess
-            relative rejection reliability against negative expressions. 
+            R$^2$EC features three key advancements: (1) diverse reasoning scenarios including forged sample reasoning, 
+            artistic and sports understanding, visually intensive settings, and more; 
+            (2) variable target counts covering none-target, single-target, and multi-target scenarios; 
+            (3) flexible image inputs supporting single-image and multi-image inputs. 
+            Furthermore, as conventional metrics are insufficient for this generalized task setting, 
+            we propose Generalized Grounding Accuracy Metric (GGA), a unified metric for evaluating REC performance across diverse scenarios. 
           </p>
           <p>
-            Finally, we introduce <strong style="color: #2864C5; font-size: 1.05em;">Multi-task Consistency Checker (MCC)</strong>, a training-free but plug-and-play strategy that enhances model performance with one click by enforcing consistency self-verification. Extensive experiments demonstrate that
-            this work significantly advances the performance of existing REC models in complex scenarios, paving the way for open-world REC. 
+            Finally, we develop a progressive reasoning agent (ProRA), which decouples complex expressions into core semantics and sub-evidences via 
+            a three-stage Observation–Candidate Generation–Verification cascade, alleviating target omission and confusion between visually similar instances. 
+            Extensive experiments demonstrate that R$^2$EC substantially challenges existing models in complex reasoning scenarios, 
+            paving the way for reasoning-centric REC.
           </p>
         </div>
       </div>
@@ -159,18 +164,18 @@
         <h2 class="title is-3">Benchmark Design</h2>
         <div class="content has-text-justified">
           <p>
-            Overview and representative qualitative examples of the <strong>OpenRef</strong> benchmark.
+            Overview and representative qualitative examples of the <strong>R$^2$EC</strong> benchmark.
           </p>
         </div>
 
         <div class="has-text-centered mb-6"> 
-          <a href="static/images/dataset_vis.svg" target="_blank" title="Click to open full high-resolution SVG in a new tab">
+          <a href="static/images/data_vis.svg" target="_blank" title="Click to open full high-resolution SVG in a new tab">
             <figure class="image" style="transition: transform 0.3s; cursor: zoom-in;">
-              <img src="static/images/dataset_vis.svg" alt="OpenRef Dataset Visualization" style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.1);">
+              <img src="static/images/dataset_vis.pdf" alt="OpenRef Dataset Visualization" style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.1);">
             </figure>
           </a>
           <p class="subtitle is-6 mt-3 has-text-grey">
-            Figure 1: Comprehensive visualization of OpenRef Benchmark.
+            Figure 1: Comprehensive visualization of R$^2$EC Benchmark.
           </p>
         </div>
       </div>
@@ -184,7 +189,7 @@
         
         <div class="content has-text-justified mt-4">
           <p>
-            <strong>OpenRef</strong> benchmark establishes a large-scale, robust evaluation environment tailored for open-world Referring Expression Comprehension. The detailed statistical composition is summarized below:
+            <strong>R$^2$EC</strong> benchmark establishes a large-scale, robust evaluation environment tailored for open-world Referring Expression Comprehension. The detailed statistical composition is summarized below:
           </p>
         </div>
 
