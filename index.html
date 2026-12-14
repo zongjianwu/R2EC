@@ -591,47 +591,56 @@ function toggleOpenRefTable(type) {
   <div class="container is-max-desktop">
     <div class="columns is-centered">
       <div class="column is-full-width">
+
         <h2 class="title is-3">Progressive Reasoning Agent (ProRA)</h2>
-        
+
         <div class="content has-text-justified mt-4">
           <p>
-            To alleviate logical hallucinations in open-world visual grounding, we unveil a fundamental task conflict between Referring Expression Comprehension (REC) and referring counting within Multimodal Large Language Models (MLLMs). 
-            Driven by this insight, we propose the Multi-task Consistency Checker (MCC), a training-free framework designed to tap into the self-verification capabilities of MLLMs. By enforcing strict logical agreement between referring 
-            counting and object detection during inference, MCC substantially boosts both grounding accuracy and negative sample rejection reliability.
+            To address the challenges of distinguishing co-located instances
+            of the same semantic category and suppressing background distractions,
+            we propose a <strong>Progressive Reasoning Agent (ProRA)</strong>
+            for complex visual grounding. Instead of relying on one-shot
+            localization, ProRA adopts a coarse-to-fine reasoning strategy
+            that decomposes each referring expression into a primary target
+            descriptor and a set of supporting sub-evidences. It progressively
+            verifies these evidences to refine candidate regions and eliminate
+            spurious matches. Extensive evaluations across mainstream MLLMs
+            demonstrate that ProRA effectively resolves fine-grained visual
+            ambiguities and improves localization accuracy, providing a
+            practical training-free paradigm for progressive visual grounding.
           </p>
         </div>
 
-        <div class="columns is-vcentered mt-5">
-          
-          <div class="column is-6">
-            <div class="has-text-centered" style="border-right: 1px dashed #EDF3FB; padding-right: 15px;">
-              <a href="static/images/MCC_motivation.svg" target="_blank" title="Click to view full motivation">
+        <div class="columns is-centered mt-5">
+          <div class="column is-11">
+            <div class="has-text-centered">
+              <a href="static/images/ProRA.svg"
+                 target="_blank"
+                 title="Click to view full ProRA pipeline">
                 <figure class="image">
-                  <img src="static/images/MCC_motivation.svg" alt="MCC Motivation" style="width: 100%; height: auto; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+                  <img
+                    src="static/images/ProRA.svg"
+                    alt="Overall Pipeline of ProRA"
+                    style="
+                      width: 100%;
+                      height: auto;
+                      border-radius: 6px;
+                      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+                    ">
                 </figure>
               </a>
-              <p class="subtitle is-7 mt-2 has-text-grey">
-                (a) Motivation of MCC
+
+              <p class="subtitle is-7 mt-3 has-text-grey">
+                Overall Pipeline of ProRA
               </p>
             </div>
           </div>
-
-          <div class="column is-6">
-            <div class="has-text-centered" style="padding-left: 15px;">
-              <a href="static/images/MCC.svg" target="_blank" title="Click to view full pipeline">
-                <figure class="image">
-                  <img src="static/images/MCC.svg" alt="MCC Method Pipeline" style="width: 100%; height: auto; border-radius: 6px; box-shadow: 0 2px 12px rgba(0,0,0,0.08);">
-                </figure>
-              </a>
-              <p class="subtitle is-7 mt-2 has-text-grey">
-                (b) Overall Pipeline of MCC
-              </p>
-            </div>
-          </div>
-
         </div>
+
       </div>
     </div>
+  </div>
+</section>
 
     <hr class="my-6" style="background-color: #EDF3FB; height: 1px;">
 
