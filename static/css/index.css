@@ -392,3 +392,314 @@ a:hover {
     padding-right: 1rem;
   }
 }
+
+
+/* =========================================================
+   R²EC homepage layout refinement
+   Compact academic layout with clearer hierarchy and rhythm.
+   ========================================================= */
+:root {
+  --r2ec-content-width: 1080px;
+  --r2ec-radius: 14px;
+  --r2ec-shadow: 0 8px 28px rgba(23, 43, 77, 0.055);
+}
+
+/* Keep the page visually centered and avoid overly wide text lines. */
+.container.is-max-desktop {
+  width: calc(100% - 3rem);
+  max-width: var(--r2ec-content-width) !important;
+}
+
+.section {
+  padding-top: 3.6rem;
+  padding-bottom: 3.6rem;
+}
+
+.section .content {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section .content p {
+  line-height: 1.78;
+  color: #40516A;
+}
+
+/* Hero: tighter title block, stronger project identity, calmer background. */
+.hero {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(52, 120, 229, 0.10), transparent 58%),
+    linear-gradient(180deg, #F5F8FD 0%, #FFFFFF 100%) !important;
+  border-bottom: 1px solid #E5EBF3;
+}
+
+.hero .hero-body {
+  padding-top: 4.25rem;
+  padding-bottom: 3.4rem;
+}
+
+.publication-title {
+  max-width: 900px;
+  margin-bottom: 1.45rem !important;
+}
+
+.publication-authors {
+  line-height: 1.9;
+}
+
+.publication-links {
+  margin-top: 1.15rem;
+}
+
+.link-block a.button {
+  min-width: 112px;
+  height: 2.55rem;
+  border-radius: 999px;
+  padding-left: 1.15rem;
+  padding-right: 1.15rem;
+}
+
+/* Consistent section hierarchy and spacing. */
+.section .title.is-3 {
+  margin-bottom: 1.35rem;
+  font-size: 1.75rem;
+}
+
+.section .title.is-3::after {
+  width: 38px;
+  height: 3px;
+  margin-top: 0.65rem;
+}
+
+.section-abstract .column.is-four-fifths {
+  max-width: 900px;
+}
+
+.section-abstract .content p {
+  margin-bottom: 1rem;
+}
+
+.section-benchmark .has-text-centered > .image,
+.section-method figure {
+  overflow: hidden;
+  border-radius: var(--r2ec-radius);
+}
+
+.section-benchmark img,
+.section-method img {
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.section-benchmark a:hover img,
+.section-method a:hover img {
+  transform: scale(1.008);
+}
+
+/* Statistics: make the metric tiles consistent and responsive. */
+.section-benchmark .columns.is-mobile.text-center {
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  gap: 0.7rem;
+}
+
+.section-benchmark .columns.is-mobile.text-center > .column > div {
+  min-height: 94px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border: 1px solid #E5EBF3;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 14px rgba(23, 43, 77, 0.035) !important;
+}
+
+.section-benchmark .columns.is-mobile.text-center .title {
+  line-height: 1.15;
+  margin-bottom: 0.35rem;
+}
+
+/* Leaderboard: keep it within the content grid and reduce visual density. */
+.section-leaderboard {
+  padding-top: 3.5rem !important;
+  padding-bottom: 3.5rem !important;
+}
+
+.section-leaderboard > .container {
+  max-width: 1160px !important;
+  width: calc(100% - 2.5rem) !important;
+}
+
+.section-leaderboard .card {
+  border-radius: 14px !important;
+  box-shadow: var(--r2ec-shadow) !important;
+}
+
+.section-leaderboard .card-content {
+  padding: 0.85rem !important;
+}
+
+.section-leaderboard .table-container {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.section-leaderboard .r2ec-compact-table {
+  font-size: 0.70rem !important;
+  line-height: 1.2 !important;
+  table-layout: fixed;
+  width: 100%;
+}
+
+.section-leaderboard .r2ec-compact-table th,
+.section-leaderboard .r2ec-compact-table td {
+  padding: 0.38rem 0.20rem !important;
+  vertical-align: middle;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.section-leaderboard .r2ec-compact-table th:first-child,
+.section-leaderboard .r2ec-compact-table td:first-child {
+  width: 3.5%;
+}
+
+.section-leaderboard .r2ec-compact-table th:nth-child(2),
+.section-leaderboard .r2ec-compact-table td:nth-child(2) {
+  width: 15%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.section-leaderboard .r2ec-compact-table th:last-child,
+.section-leaderboard .r2ec-compact-table td:last-child {
+  width: 7%;
+}
+
+.section-leaderboard .r2ec-compact-table tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+.section-leaderboard .r2ec-compact-table tbody tr:nth-child(even) {
+  background-color: #FAFBFD;
+}
+
+/* Experimental tables: compact, readable, and horizontally scrollable on small screens. */
+.section-method .table-container {
+  border: 1px solid #E5EBF3;
+  border-radius: 10px;
+  background: #FFFFFF;
+}
+
+.section-method .table {
+  font-size: 0.82rem !important;
+}
+
+.section-method .table th,
+.section-method .table td {
+  padding: 0.62rem 0.7rem;
+  vertical-align: middle;
+}
+
+.section-method .tabs {
+  margin-top: 1.5rem;
+}
+
+.section-method .tabs ul {
+  border-bottom-color: #DCE5F0;
+}
+
+.section-method .tabs li a {
+  border-radius: 8px 8px 0 0;
+  padding: 0.65rem 1rem;
+  color: #526176;
+}
+
+.section-method .tabs li.is-active a {
+  background: #FFFFFF;
+  border-color: #DCE5F0 #DCE5F0 #FFFFFF !important;
+  color: var(--r2ec-blue) !important;
+}
+
+/* BibTeX block: slightly softer and more compact. */
+.section-bibtex {
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important;
+}
+
+.section-bibtex pre {
+  border-radius: 10px;
+}
+
+.section-bibtex code {
+  overflow-wrap: anywhere;
+}
+
+/* Responsive adjustments. */
+@media screen and (max-width: 768px) {
+  .container.is-max-desktop {
+    width: calc(100% - 1.5rem);
+  }
+
+  .section {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .hero .hero-body {
+    padding: 2.6rem 1rem 2.3rem;
+  }
+
+  .publication-title {
+    font-size: 1.55rem !important;
+    line-height: 1.28 !important;
+  }
+
+  .publication-authors {
+    font-size: 1rem !important;
+  }
+
+  .section .title.is-3 {
+    font-size: 1.45rem;
+  }
+
+  .section-benchmark .columns.is-mobile.text-center {
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  .section-benchmark .columns.is-mobile.text-center > .column {
+    flex: 1 1 30%;
+    min-width: 100px;
+    padding: 0.25rem;
+  }
+
+  .section-leaderboard > .container {
+    width: calc(100% - 1rem) !important;
+  }
+
+  .section-leaderboard .r2ec-compact-table {
+    min-width: 850px;
+  }
+
+  .section-method .table {
+    min-width: 760px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .publication-title {
+    font-size: 1.38rem !important;
+  }
+
+  .link-block a.button {
+    min-width: 100px;
+    margin: 0.2rem;
+  }
+
+  .section-benchmark .columns.is-mobile.text-center > .column {
+    flex-basis: 45%;
+  }
+}
