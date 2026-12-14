@@ -703,3 +703,28 @@ a:hover {
     flex-basis: 45%;
   }
 }
+
+
+/* Align all major section headings to the same centered content grid. */
+.section-method > .columns.is-centered {
+  width: calc(100% - 3rem);
+  max-width: var(--r2ec-content-width, 1080px);
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.section-method > .columns.is-centered > .column.is-11 {
+  width: 100%;
+  flex: none;
+}
+
+/* Remove the duplicated divider before Experimental Results. */
+.section-method > hr + hr {
+  display: none;
+}
+
+@media screen and (max-width: 768px) {
+  .section-method > .columns.is-centered {
+    width: calc(100% - 1.5rem);
+  }
+}
